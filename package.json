@@ -1,0 +1,28 @@
+{
+  "name": "typerush",
+  "version": "1.0.0",
+  "description": "TypeRush - Advanced Typing Test with Vercel Speed Insights",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sk807/typerush.git"
+  },
+  "keywords": [
+    "typing",
+    "speed-test",
+    "wpm",
+    "typing-practice"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sk807/typerush/issues"
+  },
+  "homepage": "https://github.com/sk807/typerush#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
